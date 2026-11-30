@@ -1,0 +1,30 @@
+
+# Automatically detect text files
+* text=auto
+
+# Python and web development
+*.py text
+*.js text
+*.jsx text
+*.ts text
+*.tsx text
+*.html text
+*.css text
+*.json text
+*.md text
+*.txt text
+*.yml text
+*.yaml text
+
+# Shell scripts
+*.sh text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.pkl binary
+*.joblib binary
+*.db binary
